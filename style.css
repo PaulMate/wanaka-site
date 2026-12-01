@@ -124,6 +124,8 @@ h2 { margin: 0 0 40px; max-width: 780px; font-size: clamp(26px, 3vw, 36px); line
 .feature .tags li { border-color: rgba(140, 203, 247, 0.4); background: rgba(255, 255, 255, 0.08); color: #FFFFFF; }
 .closing { margin: 36px 0 0; font-size: 18px; font-weight: 500; color: var(--navy); }
 .lead { max-width: 780px; margin: 0 0 16px; font-size: 18px; }
+h2.with-sub { margin-bottom: 10px; font-weight: 700; }
+.h2-sub { max-width: 780px; margin: 0 0 32px; font-size: clamp(18px, 2vw, 22px); color: var(--blue); }
 
 .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-bottom: 28px; }
 .stat b { display: block; width: fit-content; font-size: 44px; line-height: 1.1; font-weight: 600; color: var(--navy); }
@@ -172,3 +174,8 @@ h2 { margin: 0 0 40px; max-width: 780px; font-size: clamp(26px, 3vw, 36px); line
   .facts { grid-template-columns: 1fr; gap: 2px; }
   .facts dd { margin-bottom: 12px; }
 }
+
+/* New components, promoted together with the content */
+.refs { margin: 40px 0 0; font-size: 15px; color: #6F7D93; }
+.refs span { display: block; margin-bottom: 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; }
+
